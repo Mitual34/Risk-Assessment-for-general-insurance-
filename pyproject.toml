@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "risk-assessment-insurance"
+version = "0.1.0"
+description = "Train and score a machine-learning risk model for general insurance policies."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mitual" }]
+keywords = [
+    "insurance",
+    "machine-learning",
+    "risk-assessment",
+    "random-forest",
+    "scikit-learn",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "numpy>=1.21",
+    "pandas>=1.3",
+    "scikit-learn>=1.0",
+    "joblib>=1.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+risk-assessment = "risk_assessment.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Mitual34/Risk-Assessment-for-general-insurance-"
+Repository = "https://github.com/Mitual34/Risk-Assessment-for-general-insurance-"
+Issues = "https://github.com/Mitual34/Risk-Assessment-for-general-insurance-/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

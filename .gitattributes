@@ -1,0 +1,8 @@
+# Normalise line endings: keep LF in the repo for text files.
+* text=auto eol=lf
+
+# Treat these as binary so Git never touches their line endings.
+*.joblib binary
+*.png binary
+*.jpg binary
+*.gif binary
